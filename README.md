@@ -1,4 +1,4 @@
-![When writing the story of your life, don’t let anyone else hold the pen.](assets/banner.png)
+![Pixel art of Riccardo’s coding studio at dusk, with a mint neon sign and a cat in the window.](assets/riccardo.webp)
 
 - 👋 Hey there! I'm Ricky DeFazio, but you can call me Riccardo.
 - 💼 I'm employed full-time by the great people over at [Hy-Vee](https://www.hy-vee.com/) as a Senior Software Engineer.
